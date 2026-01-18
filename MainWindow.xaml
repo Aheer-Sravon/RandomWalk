@@ -1,0 +1,27 @@
+﻿<Window x:Class="RandomWalk.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:sp="clr-namespace:ScottPlot.WPF;assembly=ScottPlot.WPF"
+        xmlns:local="clr-namespace:RandomWalk"
+        mc:Ignorable="d"
+        Title="Random Walk" Height="700" Width="1100">
+    <Grid>
+        <Grid.ColumnDefinitions>
+            <ColumnDefinition/>
+            <ColumnDefinition Width="0*"/>
+        </Grid.ColumnDefinitions>
+        <Button x:Name="StartStopBtn" Content="Start" HorizontalAlignment="Left" Margin="1003,163,0,0" VerticalAlignment="Top" Height="34" Width="67" FontSize="20" FontFamily="Times New Roman" Click="StartStopBtn_Click"/>
+        <sp:WpfPlot x:Name="RWMainPlot" HorizontalAlignment="Left" Height="640" Margin="10,10,0,0" VerticalAlignment="Top" Width="987"/>
+        <ComboBox x:Name="PComboBox" SelectedIndex="2" HorizontalAlignment="Left" Margin="1003,63,0,0" VerticalAlignment="Top" Width="67" AutomationProperties.HelpText="Select P" Text="Select P" FontFamily="Times New Roman" FontSize="18" HorizontalContentAlignment="Center" Height="27">
+            <ComboBoxItem Content="0.1" FontFamily="Times New Roman"/>
+            <ComboBoxItem Content="0.25" FontFamily="Times New Roman"/>
+            <ComboBoxItem Content="0.5" FontFamily="Times New Roman"/>
+            <ComboBoxItem Content="0.75" FontFamily="Times New Roman"/>
+            <ComboBoxItem Content="0.9" FontFamily="Times New Roman"/>
+        </ComboBox>
+        <Label Content="Select P: " HorizontalAlignment="Left" Margin="998,25,0,0" VerticalAlignment="Top" FontFamily="Times New Roman" FontSize="20" Height="33" Width="86"/>
+        <Button x:Name="ResetBtn" Content="Reset" HorizontalAlignment="Left" Margin="1003,217,0,0" VerticalAlignment="Top" Height="34" Width="67" FontSize="20" FontFamily="Times New Roman" Click="ResetBtn_Click"/>
+    </Grid>
+</Window>
