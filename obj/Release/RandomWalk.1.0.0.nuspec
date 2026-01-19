@@ -1,0 +1,24 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<package xmlns="http://schemas.microsoft.com/packaging/2012/06/nuspec.xsd">
+  <metadata>
+    <id>RandomWalk</id>
+    <version>1.0.0</version>
+    <authors>RandomWalk</authors>
+    <description>Package Description</description>
+    <repository type="git" commit="fa18f0ae858f2cc24ac396814ce9185c6405309e" />
+    <dependencies>
+      <group targetFramework="net10.0-windows7.0">
+        <dependency id="ScottPlot.WPF" version="5.1.57" exclude="Build,Analyzers" />
+      </group>
+    </dependencies>
+    <frameworkReferences>
+      <group targetFramework="net10.0-windows7.0">
+        <frameworkReference name="Microsoft.WindowsDesktop.App.WPF" />
+      </group>
+    </frameworkReferences>
+  </metadata>
+  <files>
+    <file src="C:\Users\Takiz\source\repos\RandomWalk\bin\Release\net10.0-windows\RandomWalk.runtimeconfig.json" target="lib\net10.0-windows7.0\RandomWalk.runtimeconfig.json" />
+    <file src="C:\Users\Takiz\source\repos\RandomWalk\bin\Release\net10.0-windows\RandomWalk.dll" target="lib\net10.0-windows7.0\RandomWalk.dll" />
+  </files>
+</package>

@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("RandomWalk")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+fa18f0ae858f2cc24ac396814ce9185c6405309e")]
 [assembly: System.Reflection.AssemblyProductAttribute("RandomWalk")]
 [assembly: System.Reflection.AssemblyTitleAttribute("RandomWalk")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

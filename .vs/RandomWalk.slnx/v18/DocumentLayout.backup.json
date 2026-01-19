@@ -29,8 +29,7 @@
               "ToolTip": "C:\\Users\\Takiz\\source\\repos\\RandomWalk\\MainWindow.xaml",
               "RelativeToolTip": "MainWindow.xaml",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
-              "WhenOpened": "2026-01-18T08:46:33.699Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-01-18T08:46:33.699Z"
             },
             {
               "$type": "Document",
@@ -38,9 +37,9 @@
               "Title": "MainWindow.xaml.cs",
               "DocumentMoniker": "C:\\Users\\Takiz\\source\\repos\\RandomWalk\\MainWindow.xaml.cs",
               "RelativeDocumentMoniker": "MainWindow.xaml.cs",
-              "ToolTip": "C:\\Users\\Takiz\\source\\repos\\RandomWalk\\MainWindow.xaml.cs*",
-              "RelativeToolTip": "MainWindow.xaml.cs*",
-              "ViewState": "AgIAADwAAAAAAAAAAAAYwFgAAAAvAAAAAAAAAA==",
+              "ToolTip": "C:\\Users\\Takiz\\source\\repos\\RandomWalk\\MainWindow.xaml.cs",
+              "RelativeToolTip": "MainWindow.xaml.cs",
+              "ViewState": "AgIAAEAAAAAAAAAAAAAqwFgAAAAvAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-01-18T08:46:31.965Z",
               "EditorCaption": ""
